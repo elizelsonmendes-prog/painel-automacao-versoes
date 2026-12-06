@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.2.1_x64-setup.exe",
-  "notas": "O painel abre maximizado, sem cortar o menu.",
-  "versao": "0.2.1"
+  "versao": "0.3.0",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.3.0_x64-setup.exe",
+  "notas": "Abas novas: Cofre (ler e buscar as notas dentro do painel) e Conversa (pedir ao Claude e ver as respostas)."
 }
