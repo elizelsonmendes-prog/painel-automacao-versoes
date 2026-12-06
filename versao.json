@@ -1,5 +1,5 @@
 {
-  "versao": "0.4.0",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.0_x64-setup.exe",
-  "notas": "Aba nova: Mapa (as frentes da automação, o que está em foco e os movimentos recentes)."
+  "notas": "Aviso de versão nova aparece no alto de todas as telas, e o rodapé do menu mostra a versão instalada.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.1_x64-setup.exe",
+  "versao": "0.4.1"
 }
