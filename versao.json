@@ -1,5 +1,5 @@
 {
-  "versao": "0.3.0",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.3.0_x64-setup.exe",
-  "notas": "Abas novas: Cofre (ler e buscar as notas dentro do painel) e Conversa (pedir ao Claude e ver as respostas)."
+  "versao": "0.4.0",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.0_x64-setup.exe",
+  "notas": "Aba nova: Mapa (as frentes da automação, o que está em foco e os movimentos recentes)."
 }
