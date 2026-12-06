@@ -1,5 +1,5 @@
 {
-  "notas": "Aviso de versão nova aparece no alto de todas as telas, e o rodapé do menu mostra a versão instalada.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.1_x64-setup.exe",
-  "versao": "0.4.1"
+  "notas": "Proteção: se a pasta de trabalho já tinha skills feitas antes do painel, elas são guardadas e passam para skills-do-cliente, nunca apagadas.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.2_x64-setup.exe",
+  "versao": "0.4.2"
 }
