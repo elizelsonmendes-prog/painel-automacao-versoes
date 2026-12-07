@@ -1,5 +1,5 @@
 {
-  "notas": "Memória do escritório: o Claude consulta a pasta Memória do cofre (Índice e notas ligadas) antes de cada pedido e anota no fim o que aprendeu, separado por perfil. Na Conversa, cada resposta mostra as notas usadas e tem o botão \"Lembrar disto\". No Cofre, a vista \"Gráfico\" mostra as notas ligadas, acende as usadas no último pedido e aponta as notas soltas com \"Ligar ao Índice\". Novo botão de microfone para falar o pedido: o áudio vira texto neste computador e vai para o campo para você conferir. Ícone com o monograma ULN em todos os tamanhos.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.4_x64-setup.exe",
-  "versao": "0.6.4"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.5_x64-setup.exe",
+  "notas": "Microfone mais simples: o botão abre a digitação por voz do próprio Windows (a mesma das teclas Windows + H). O texto aparece no campo enquanto você fala; confira antes de enviar.",
+  "versao": "0.6.5"
 }
