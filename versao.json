@@ -1,5 +1,5 @@
 {
-  "notas": "Licença do painel: na primeira abertura o painel pede a chave de ativação recebida do suporte. Ele confere a licença uma vez por dia, funciona até 7 dias sem internet e avisa 7 dias antes de vencer. Nova seção \"5. Licença\" em Configurações.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.0_x64-setup.exe",
-  "versao": "0.6.0"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.1_x64-setup.exe",
+  "versao": "0.6.1",
+  "notas": "Novo botão \"Pedir ao cliente\" em cada prazo: o Claude escreve a mensagem pedindo documento, informação, assinatura ou comparecimento, e o painel abre o seu WhatsApp ou e-mail com o texto pronto para você conferir e enviar. Nada é enviado sozinho. Também: a licença mostra quando é por tempo indeterminado, botões não cortam mais o texto e a tela Hoje não mostra mais \"null\"."
 }
