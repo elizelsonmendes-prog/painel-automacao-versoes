@@ -1,5 +1,5 @@
 {
-  "notas": "Marca UnaLegis no painel: símbolo e nome no topo, ícone novo no PC (monograma UnaLegis na área de trabalho e no menu Iniciar, L na barra de tarefas). Saiu a linha clara que descia pela tela.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.5.2_x64-setup.exe",
-  "versao": "0.5.2"
+  "notas": "Licença do painel: na primeira abertura o painel pede a chave de ativação recebida do suporte. Ele confere a licença uma vez por dia, funciona até 7 dias sem internet e avisa 7 dias antes de vencer. Nova seção \"5. Licença\" em Configurações.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.0_x64-setup.exe",
+  "versao": "0.6.0"
 }
