@@ -1,5 +1,5 @@
 {
-  "notas": "Conversa centralizada e mais larga em telas grandes. Em Configurações, os sistemas usados agora são escolhidos por botões (Judiciais, Comunicações, Administrativos), com espaço para acrescentar outros.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.6_x64-setup.exe",
-  "versao": "0.6.6"
+  "notas": "Pastas e minutas: em Configurações, escolha as pastas do computador ou do Google Drive que o Claude pode consultar (Só consulta ou Consulta e minutas) e o Word com o timbre do perfil. As minutas saem como arquivo novo, \"MINUTA - <peça> - <cliente> - <data>.docx\", e aparecem na Conversa com os botões Abrir minuta e Abrir pasta. \"Mapear pastas\" anota na Memória o nome e o caminho da pasta de cada cliente.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.7_x64-setup.exe",
+  "versao": "0.6.7"
 }
