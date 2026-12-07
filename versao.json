@@ -1,5 +1,5 @@
 {
-  "notas": "Pastas e minutas: em Configurações, escolha as pastas do computador ou do Google Drive que o Claude pode consultar (Só consulta ou Consulta e minutas) e o Word com o timbre do perfil. As minutas saem como arquivo novo, \"MINUTA - <peça> - <cliente> - <data>.docx\", e aparecem na Conversa com os botões Abrir minuta e Abrir pasta. \"Mapear pastas\" anota na Memória o nome e o caminho da pasta de cada cliente.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.7_x64-setup.exe",
-  "versao": "0.6.7"
+  "versao": "0.6.8",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.8_x64-setup.exe",
+  "notas": "Configurações ganhou: Skills deste perfil (Ajustar com proposta, Aplicar ou Descartar, e Voltar à versão anterior), Travas e conferência (o Claude não abre telas de protocolo ou assinatura nem altera arquivos da cliente; conferente de prazos com segunda conta; revisor de minuta opcional) e Conectores da conta Claude (Gmail, Google Agenda, Planilhas e Drive, com as ações perigosas travadas). Corrigido: as skills do kit agora são instaladas na pasta de trabalho."
 }
