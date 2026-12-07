@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.3_x64-setup.exe",
-  "notas": "Perfis de trabalho: em Configurações › 7. Perfis de trabalho você cria um perfil para cada frente (por exemplo Escritório, PGM – Procuradora 1, PGM – Procuradora 2, Juizado), cada um com o seu certificado, sistemas e pasta. O nome do perfil em uso aparece no alto e troca com um clique. Perfil com token de outra pessoa pede ciência do aviso ao ser criado, mostra os passos antes de rodar e o Claude confere o nome de quem está logado em cada sistema antes de agir. A rotina agendada continua só no perfil principal.",
-  "versao": "0.6.3"
+  "notas": "Memória do escritório: o Claude consulta a pasta Memória do cofre (Índice e notas ligadas) antes de cada pedido e anota no fim o que aprendeu, separado por perfil. Na Conversa, cada resposta mostra as notas usadas e tem o botão \"Lembrar disto\". No Cofre, a vista \"Gráfico\" mostra as notas ligadas, acende as usadas no último pedido e aponta as notas soltas com \"Ligar ao Índice\". Novo botão de microfone para falar o pedido: o áudio vira texto neste computador e vai para o campo para você conferir. Ícone com o monograma ULN em todos os tamanhos.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.4_x64-setup.exe",
+  "versao": "0.6.4"
 }
