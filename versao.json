@@ -1,5 +1,5 @@
 {
-  "versao": "0.6.8",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.8_x64-setup.exe",
-  "notas": "Configurações ganhou: Skills deste perfil (Ajustar com proposta, Aplicar ou Descartar, e Voltar à versão anterior), Travas e conferência (o Claude não abre telas de protocolo ou assinatura nem altera arquivos da cliente; conferente de prazos com segunda conta; revisor de minuta opcional) e Conectores da conta Claude (Gmail, Google Agenda, Planilhas e Drive, com as ações perigosas travadas). Corrigido: as skills do kit agora são instaladas na pasta de trabalho."
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.9_x64-setup.exe",
+  "notas": "Ações rápidas: botões na tela Hoje e na Conversa para rodar pedidos prontos (ler sistemas e lançar prazos, minutar peça, resumo de cliente, conferir prazos da semana). O botão pode perguntar um dado antes de rodar, como o número do processo. Crie, edite, reordene e remova em Configurações › Ações rápidas; cada perfil tem os seus. Ao criar uma skill nova, o painel oferece um botão para ela. Ícone do painel de volta ao monograma da 0.6.0.",
+  "versao": "0.6.9"
 }
