@@ -1,5 +1,5 @@
 {
-  "notas": "Proteção: se a pasta de trabalho já tinha skills feitas antes do painel, elas são guardadas e passam para skills-do-cliente, nunca apagadas.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.2_x64-setup.exe",
-  "versao": "0.4.2"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.4.3_x64-setup.exe",
+  "versao": "0.4.3",
+  "notas": "Minutas: botões Abrir no Word (ou no Google Docs) e Pasta do cliente; os pontos a conferir abrem no Cofre."
 }
