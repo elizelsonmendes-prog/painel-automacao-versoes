@@ -1,5 +1,5 @@
 {
-  "notas": "Visual novo do painel: tema escuro futurista, Mapa em 3D com o Claude no centro, partículas e faixa de atividade em todas as telas.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.5.0_x64-setup.exe",
-  "versao": "0.5.0"
+  "notas": "Mapa: o nome UnaLegis aparece no centro do globo, no lugar de \"CLAUDE\". O globo, os pontos e as linhas continuam iguais.",
+  "versao": "0.5.1",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.5.1_x64-setup.exe"
 }
