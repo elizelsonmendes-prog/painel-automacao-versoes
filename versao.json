@@ -1,5 +1,5 @@
 {
-  "versao": "0.6.11",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.11_x64-setup.exe",
-  "notas": "O Claude responde sempre em português. Ao abrir, o painel avisa se o Claude Code não está logado e mostra como entrar. Nos perfis com token de outra pessoa, novo botão \"Só conversar\" (sem abrir os sistemas). O aviso \"Já tem uma execução em andamento\" não fica mais preso depois de uma falha. Na Conversa, a janela de andamento fecha sozinha quando dá certo. Também: caminho do Claude Code em Conferir instalação e mensagens mais claras ao abrir pastas."
+  "notas": "Configurações em 4 abas (Escritório, Automação, Segurança, Sistema), com os campos técnicos em \"Avançado\". Conversa mais limpa. A tela Hoje ganhou \"Próximos passos\", que mostra o que falta configurar e leva direto até lá, e cartões de número mais baixos. Prazos, Minutas e Audiências vazias explicam o que fazer e têm o botão do próximo passo. O Histórico do Cofre mostra data, hora e o assunto. O Mapa não rola mais para o lado. A faixa de atividade mostra as 3 últimas ações, paradas e clicáveis.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.12_x64-setup.exe",
+  "versao": "0.6.12"
 }
