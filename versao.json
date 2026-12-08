@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.14_x64-setup.exe",
-  "notas": "Ajustes da configuração assistida depois do teste em computador real: o teste de leitura do sistema abre o endereço numa aba nova (antes falhava procurando a aba já aberta) e o teste final roda todos os itens mesmo quando um falha; o painel abre o navegador sozinho quando ele está fechado, no teste e na rotina; toda espera (login, extensão, vincular) tem \"Parar de esperar\" e explica o que fazer; o certificado aparece só com o nome; as skills antigas não se repetem e só as do escritório vêm marcadas; dá para seguir sem agendar a rotina; os \"Próximos passos\" da tela Hoje se atualizam; o painel abre uma janela só; usar o Gmail marca \"E-mail\" nos sistemas; o Histórico mostra o resultado dos testes em frase.",
-  "versao": "0.6.14"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.15_x64-setup.exe",
+  "notas": "Cofre: o Gráfico agora mostra todas as notas do cofre como pontos ligados entre si (memória, prazos, minutas, audiências e histórico), no estilo do Obsidian: um clique mostra com o que a nota se liga, dois cliques abrem a nota, dá para filtrar por tipo e destacar pelo nome; o texto da nota voltou a rolar, o Gráfico não é mais coberto pela nota aberta e a Memória vazia explica o que fazer. Configuração assistida: \"Pedir ajuda ao Claude\" monta um pedido pronto quando um passo trava (o Claude do computador só olha e explica) e \"Copiar resumo da implantação\" entrega o que ficou configurado, o teste final e o que falta.",
+  "versao": "0.6.15"
 }
