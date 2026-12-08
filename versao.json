@@ -1,5 +1,5 @@
 {
-  "versao": "0.6.13",
-  "notas": "Configuração assistida: ao abrir o painel pela primeira vez (ou pelo botão \"Configuração assistida\" no alto das Configurações), um passo a passo de 8 passos confere o Claude Code e o login, procura o que já existe no computador (skills, certificados, tribunais nos favoritos, pastas e rotinas agendadas), preenche os dados do escritório, cria as pastas, instala as skills, grava o perfil, confere o navegador e os conectores e termina com um teste só de leitura. O que faltar aparece em \"Completar o perfil\" nos Próximos passos da tela Hoje.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.13_x64-setup.exe"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.14_x64-setup.exe",
+  "notas": "Ajustes da configuração assistida depois do teste em computador real: o teste de leitura do sistema abre o endereço numa aba nova (antes falhava procurando a aba já aberta) e o teste final roda todos os itens mesmo quando um falha; o painel abre o navegador sozinho quando ele está fechado, no teste e na rotina; toda espera (login, extensão, vincular) tem \"Parar de esperar\" e explica o que fazer; o certificado aparece só com o nome; as skills antigas não se repetem e só as do escritório vêm marcadas; dá para seguir sem agendar a rotina; os \"Próximos passos\" da tela Hoje se atualizam; o painel abre uma janela só; usar o Gmail marca \"E-mail\" nos sistemas; o Histórico mostra o resultado dos testes em frase.",
+  "versao": "0.6.14"
 }
