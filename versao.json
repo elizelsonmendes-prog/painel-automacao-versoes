@@ -1,5 +1,5 @@
 {
-  "notas": "Configurações em 4 abas (Escritório, Automação, Segurança, Sistema), com os campos técnicos em \"Avançado\". Conversa mais limpa. A tela Hoje ganhou \"Próximos passos\", que mostra o que falta configurar e leva direto até lá, e cartões de número mais baixos. Prazos, Minutas e Audiências vazias explicam o que fazer e têm o botão do próximo passo. O Histórico do Cofre mostra data, hora e o assunto. O Mapa não rola mais para o lado. A faixa de atividade mostra as 3 últimas ações, paradas e clicáveis.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.12_x64-setup.exe",
-  "versao": "0.6.12"
+  "versao": "0.6.13",
+  "notas": "Configuração assistida: ao abrir o painel pela primeira vez (ou pelo botão \"Configuração assistida\" no alto das Configurações), um passo a passo de 8 passos confere o Claude Code e o login, procura o que já existe no computador (skills, certificados, tribunais nos favoritos, pastas e rotinas agendadas), preenche os dados do escritório, cria as pastas, instala as skills, grava o perfil, confere o navegador e os conectores e termina com um teste só de leitura. O que faltar aparece em \"Completar o perfil\" nos Próximos passos da tela Hoje.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.13_x64-setup.exe"
 }
