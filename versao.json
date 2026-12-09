@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.15_x64-setup.exe",
-  "notas": "Cofre: o Gráfico agora mostra todas as notas do cofre como pontos ligados entre si (memória, prazos, minutas, audiências e histórico), no estilo do Obsidian: um clique mostra com o que a nota se liga, dois cliques abrem a nota, dá para filtrar por tipo e destacar pelo nome; o texto da nota voltou a rolar, o Gráfico não é mais coberto pela nota aberta e a Memória vazia explica o que fazer. Configuração assistida: \"Pedir ajuda ao Claude\" monta um pedido pronto quando um passo trava (o Claude do computador só olha e explica) e \"Copiar resumo da implantação\" entrega o que ficou configurado, o teste final e o que falta.",
-  "versao": "0.6.15"
+  "versao": "0.6.16",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.16_x64-setup.exe",
+  "notas": "Sistemas que pedem entrada em toda aba nova (como o Projudi TJPR): o Claude abre uma aba só, espera nela até 5 minutos e o painel avisa a titular para entrar com o certificado ali mesmo; vale no teste final da configuração assistida e na rotina rodada pelo botão. Na rotina agendada, sem ninguém no computador, o sistema que pedir entrada fica registrado no relatório e a rotina segue com o e-mail e as outras fontes."
 }
