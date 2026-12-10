@@ -1,5 +1,5 @@
 {
-  "versao": "0.6.16",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.16_x64-setup.exe",
-  "notas": "Sistemas que pedem entrada em toda aba nova (como o Projudi TJPR): o Claude abre uma aba só, espera nela até 5 minutos e o painel avisa a titular para entrar com o certificado ali mesmo; vale no teste final da configuração assistida e na rotina rodada pelo botão. Na rotina agendada, sem ninguém no computador, o sistema que pedir entrada fica registrado no relatório e a rotina segue com o e-mail e as outras fontes."
+  "versao": "0.6.17",
+  "notas": "Minutas com cara de explorador do Windows: atalhos (Para revisar, Vence esta semana, Protocoladas, Todas) e a árvore das suas pastas de verdade, inclusive o Google Drive para computador; no meio a lista com o caminho e as versões v1/v2; à direita a folha da minuta com os pontos a conferir numerados. Botões para abrir no Word, pedir ajuste ao Claude, marcar como revisada ou protocolada e abrir a pasta. Nada é apagado nem movido. A configuração assistida também encontra a pasta de peças antigas e a liga só para consulta.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.17_x64-setup.exe"
 }
