@@ -1,5 +1,5 @@
 {
-  "versao": "0.6.18",
-  "notas": "A prévia das Minutas agora mostra imagens: o logo do papel timbrado no alto da folha e as imagens do texto no lugar certo, do tamanho que estão no Word. Fotos (JPG, PNG) e PDFs das pastas também aparecem na prévia, sem precisar abrir outro programa. Imagem em formato antigo do Word (EMF) aparece como \"[imagem]\", com aviso para abrir no Word.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.18_x64-setup.exe"
+  "notas": "Prazos em calendário (mês e semana), com o aviso de quais prazos já estão no Google Agenda e um botão que abre o dia na agenda; audiências marcadas aparecem com a hora. Cada prazo agora mostra de onde veio (sistema, evento, data da intimação e a regra da contagem), com a janela \"De onde veio este prazo\". Na tela Hoje, o cartão \"O que a rotina leu hoje\" mostra o que foi lido em cada fonte e o que ficou de fora, com o motivo e o botão \"Ler agora\"; o relatório completo separa o que precisa ser verificado.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.19_x64-setup.exe",
+  "versao": "0.6.19"
 }
