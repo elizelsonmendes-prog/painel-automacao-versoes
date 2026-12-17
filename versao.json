@@ -1,5 +1,5 @@
 {
-  "notas": "Importar skill: o painel agora acha o SKILL.md mesmo dentro de pastas dentro de pastas, com o nome em minúsculas (skill.md) e ignorando a pasta __MACOSX de alguns .zip. Se houver duas skills juntas, pede uma de cada vez; se não houver SKILL.md, explica como baixar a skill do Claude.",
-  "versao": "0.7.5",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.5_x64-setup.exe"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.6_x64-setup.exe",
+  "notas": "Importar skill: aceita o pacote baixado do Claude com o SKILL.md numa pasta \"skill\" e os modelos, minutas e PDFs ao lado dela: o painel junta tudo numa skill só, sem substituir nada. Também aceita o arquivo da skill com outro nome (ex.: \"recursos-procon.md\" ou \".md.txt\"), desde que comece com o cabeçalho de skill (name/description).",
+  "versao": "0.7.6"
 }
