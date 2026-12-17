@@ -1,5 +1,5 @@
 {
-  "versao": "0.7.4",
-  "notas": "Skills: novo botão \"Importar skill\" (Configurações › Automação › Skills) para trazer uma skill pronta, em pasta ou .zip, feita no app do Claude; se ela citar caminhos de fora do computador, o painel oferece ajustar. Perfis: botão \"Órgão público\" pede só o nome do órgão (sem exigir autorização) e prepara o perfil para trabalhar normalmente com as regras da Fazenda Pública.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.4_x64-setup.exe"
+  "notas": "Importar skill: o painel agora acha o SKILL.md mesmo dentro de pastas dentro de pastas, com o nome em minúsculas (skill.md) e ignorando a pasta __MACOSX de alguns .zip. Se houver duas skills juntas, pede uma de cada vez; se não houver SKILL.md, explica como baixar a skill do Claude.",
+  "versao": "0.7.5",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.5_x64-setup.exe"
 }
