@@ -1,5 +1,5 @@
 {
-  "notas": "Perfis independentes: nova opção \"Usar só as skills deste perfil\" (Configurações › Automação › Skills), para um perfil usar só a rotina e as skills dele, sem as padrões do programa. O painel também não deixa mais dois perfis usarem a mesma pasta de trabalho ou o mesmo cofre, para prazos, minutas e histórico não se misturarem.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.2_x64-setup.exe",
-  "versao": "0.7.2"
+  "versao": "0.7.3",
+  "notas": "Perfis: cada skill do programa pode ser ligada ou desligada só no perfil aberto (\"Tirar deste perfil\" / \"Usar neste perfil\", em Configurações › Automação › Skills). Novo campo \"Perfil do Chrome deste perfil\": o painel abre o Chrome direto no perfil certo, sem a tela de escolha, fecha antes se estiver aberto em outro perfil e, na rotina, fecha no fim quando foi ele que abriu.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.3_x64-setup.exe"
 }
