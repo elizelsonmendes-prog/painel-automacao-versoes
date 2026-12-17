@@ -1,5 +1,5 @@
 {
-  "versao": "0.7.0",
-  "notas": "Conversa como o chat do Claude: cole imagens (Ctrl+V), arraste arquivos ou use o clipe para anexar imagem, PDF, Word ou texto. O Claude lembra das mensagens anteriores até você clicar em \"Nova conversa\", e a resposta aparece enquanto ele trabalha. Peça também mudanças no próprio painel (como uma tarefa é feita, ações rápidas, horário da rotina, sistemas): o Claude prepara a proposta e nada muda até você conferir e clicar em Aplicar. Certificado e senhas: o painel escolhe o certificado do perfil e, depois que você aceitar o aviso de riscos, digita o PIN e preenche as senhas de sites (como o SEI) que você mesma cadastrar em Configurações › Perfis. Ficam guardados só neste computador, cifrados pelo Windows; o Claude nunca vê.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.0_x64-setup.exe"
+  "notas": "Certificado: o painel agora acha a janela \"Selecione um certificado\" do Chrome e marca sozinho o certificado do perfil (se ainda não conseguir, ele anota o que viu para o suporte). Perfis independentes: cada perfil tem a própria rotina agendada, com o horário dele, e pode ler só o e-mail dele (campo \"E-mail deste perfil\" em Configurações › Segurança). Para o Drive de cada perfil, use a pasta sincronizada no computador.",
+  "versao": "0.7.1",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.1_x64-setup.exe"
 }
