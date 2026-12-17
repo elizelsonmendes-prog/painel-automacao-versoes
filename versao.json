@@ -1,5 +1,5 @@
 {
-  "versao": "0.7.3",
-  "notas": "Perfis: cada skill do programa pode ser ligada ou desligada só no perfil aberto (\"Tirar deste perfil\" / \"Usar neste perfil\", em Configurações › Automação › Skills). Novo campo \"Perfil do Chrome deste perfil\": o painel abre o Chrome direto no perfil certo, sem a tela de escolha, fecha antes se estiver aberto em outro perfil e, na rotina, fecha no fim quando foi ele que abriu.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.3_x64-setup.exe"
+  "versao": "0.7.4",
+  "notas": "Skills: novo botão \"Importar skill\" (Configurações › Automação › Skills) para trazer uma skill pronta, em pasta ou .zip, feita no app do Claude; se ela citar caminhos de fora do computador, o painel oferece ajustar. Perfis: botão \"Órgão público\" pede só o nome do órgão (sem exigir autorização) e prepara o perfil para trabalhar normalmente com as regras da Fazenda Pública.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.4_x64-setup.exe"
 }
