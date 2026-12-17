@@ -1,5 +1,5 @@
 {
-  "notas": "Certificado: o painel agora acha a janela \"Selecione um certificado\" do Chrome e marca sozinho o certificado do perfil (se ainda não conseguir, ele anota o que viu para o suporte). Perfis independentes: cada perfil tem a própria rotina agendada, com o horário dele, e pode ler só o e-mail dele (campo \"E-mail deste perfil\" em Configurações › Segurança). Para o Drive de cada perfil, use a pasta sincronizada no computador.",
-  "versao": "0.7.1",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.1_x64-setup.exe"
+  "notas": "Perfis independentes: nova opção \"Usar só as skills deste perfil\" (Configurações › Automação › Skills), para um perfil usar só a rotina e as skills dele, sem as padrões do programa. O painel também não deixa mais dois perfis usarem a mesma pasta de trabalho ou o mesmo cofre, para prazos, minutas e histórico não se misturarem.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.2_x64-setup.exe",
+  "versao": "0.7.2"
 }
