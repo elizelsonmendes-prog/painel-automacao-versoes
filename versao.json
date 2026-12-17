@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.6_x64-setup.exe",
-  "notas": "Importar skill: aceita o pacote baixado do Claude com o SKILL.md numa pasta \"skill\" e os modelos, minutas e PDFs ao lado dela: o painel junta tudo numa skill só, sem substituir nada. Também aceita o arquivo da skill com outro nome (ex.: \"recursos-procon.md\" ou \".md.txt\"), desde que comece com o cabeçalho de skill (name/description).",
-  "versao": "0.7.6"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.7_x64-setup.exe",
+  "versao": "0.7.7",
+  "notas": "Ajustar skill: o painel copia a pasta inteira da skill (modelos, PDFs, scripts) antes de o Claude preparar a proposta, e ao aplicar nenhum arquivo some. O campo \"O que mudar?\" já vem preenchido quando a skill importada cita caminhos de outro computador."
 }
