@@ -1,5 +1,5 @@
 {
-  "versao": "0.6.21",
-  "notas": "Instalar com um clique: quando falta o Python (usado na contagem de prazos) ou o Claude Code, aparece o botão \"Instalar agora\" na tela Hoje, no Mapa e em Configurações. O painel baixa, instala e confere sozinho; o Python fica só na sua conta do Windows. Se o Windows pedir uma confirmação, é só confirmar.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.6.21_x64-setup.exe"
+  "versao": "0.7.0",
+  "notas": "Conversa como o chat do Claude: cole imagens (Ctrl+V), arraste arquivos ou use o clipe para anexar imagem, PDF, Word ou texto. O Claude lembra das mensagens anteriores até você clicar em \"Nova conversa\", e a resposta aparece enquanto ele trabalha. Peça também mudanças no próprio painel (como uma tarefa é feita, ações rápidas, horário da rotina, sistemas): o Claude prepara a proposta e nada muda até você conferir e clicar em Aplicar. Certificado e senhas: o painel escolhe o certificado do perfil e, depois que você aceitar o aviso de riscos, digita o PIN e preenche as senhas de sites (como o SEI) que você mesma cadastrar em Configurações › Perfis. Ficam guardados só neste computador, cifrados pelo Windows; o Claude nunca vê.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.0_x64-setup.exe"
 }
