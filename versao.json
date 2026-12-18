@@ -1,5 +1,5 @@
 {
-  "notas": "Certificado: o painel achava a janela \"Selecione um certificado\" e escolhia o certificado do perfil, mas não conseguia confirmar que ele ficou marcado e, por segurança, não apertava OK. Agora confere também pela linha inteira e pela lista (o Chrome marca de outro jeito) e continua só apertando OK com o certificado certo marcado. Se ainda falhar, anota em vigia-janelas.txt como a lista aparece, sem o nome do certificado.",
-  "versao": "0.7.24",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.24_x64-setup.exe"
+  "notas": "Entrada nos sistemas sem depender da pessoa, em três frentes.\r\n1) Certificado sem janela: em Configurações › Perfis › \"Certificado sem janela\", um clique liga a configuração oficial do Chrome e do Edge que entrega o certificado do perfil aos sites da Justiça (jus.br e gov.br) sem abrir a janela \"Selecione um certificado\". O Windows pede permissão de administrador. Vale para o computador todo e dá para desligar no mesmo lugar.\r\n2) Códigos de 2 fatores: em Configurações › Perfis › \"Códigos de 2 fatores\", a titular cola a chave do autenticador de cada sistema (com ciência do aviso). O painel gera o código e digita quando o sistema pedir, como o PJe, que pede em todo acesso. A chave fica só neste computador, no cofre de senhas do Windows.\r\n3) A escolha do certificado pela janela ficou mais firme para quem não ligar a opção 1: o painel relê a lista depois de marcar, porque o Chrome a refaz.",
+  "versao": "0.7.25",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.25_x64-setup.exe"
 }
