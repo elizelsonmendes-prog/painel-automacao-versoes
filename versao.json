@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.8_x64-setup.exe",
-  "notas": "Minutas em Word no Windows: o Claude agora pode rodar os scripts em Python das skills (como o gerar_minuta.py) também pelo PowerShell, sem pedir autorização. Antes a minuta saía em texto (.md).",
-  "versao": "0.7.8"
+  "versao": "0.7.9",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.9_x64-setup.exe",
+  "notas": "Login guardado (SEI e outros sites): o painel agora acha a aba do site mesmo quando ela não é a aba da frente, espera a página ficar pronta (até 10 segundos) e abre o Chrome de um jeito que deixa os campos da página visíveis para o preenchimento. Se ainda assim não achar, a mensagem diz o motivo."
 }
