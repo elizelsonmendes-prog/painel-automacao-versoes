@@ -1,5 +1,5 @@
 {
-  "notas": "PIN: corrigido o motivo de o painel não digitar o PIN desde a 0.7.18. A vigia das janelas de PIN e de certificado tinha ficado grande demais para a linha de comando do Windows e não chegava a abrir. Agora ela roda de um arquivo e anota em vigia-janelas.txt quando liga (\"vigia pin ligada\"), para conferência.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.23_x64-setup.exe",
-  "versao": "0.7.23"
+  "notas": "Certificado: o painel achava a janela \"Selecione um certificado\" e escolhia o certificado do perfil, mas não conseguia confirmar que ele ficou marcado e, por segurança, não apertava OK. Agora confere também pela linha inteira e pela lista (o Chrome marca de outro jeito) e continua só apertando OK com o certificado certo marcado. Se ainda falhar, anota em vigia-janelas.txt como a lista aparece, sem o nome do certificado.",
+  "versao": "0.7.24",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.24_x64-setup.exe"
 }
