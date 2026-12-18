@@ -1,5 +1,5 @@
 {
-  "notas": "PIN no PJe: o painel agora também digita o PIN guardado do perfil na janela \"Informe a senha\" do PJeOffice (usada pelo PJe, SEEU e PDPJ). Só digita com essa janela na frente, uma vez por execução. A janela do navegador e a do PJeOffice contam separado.",
-  "versao": "0.7.18",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.18_x64-setup.exe"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.19_x64-setup.exe",
+  "notas": "Rotina: antes de começar, o painel fecha o Chrome e abre de novo. O Chrome guardava a escolha de certificado de cada site até ser fechado de vez, e o Projudi e o eproc paravam de mostrar a janela do certificado. As abas abertas no Chrome fecham quando a rotina começa. Na Conversa nada muda.",
+  "versao": "0.7.19"
 }
