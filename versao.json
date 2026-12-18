@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.22_x64-setup.exe",
-  "notas": "PIN: o painel agora vigia as janelas de PIN (token e PJeOffice) separado da leitura do Chrome. Antes, a leitura do Chrome podia demorar ou travar numa página pesada, como o PDPJ, e a janela \"Informe a senha\" ficava esperando sem o painel digitar. O painel também anota as janelas Java que viu em vigia-janelas.txt, para conferência.",
-  "versao": "0.7.22"
+  "notas": "PIN: corrigido o motivo de o painel não digitar o PIN desde a 0.7.18. A vigia das janelas de PIN e de certificado tinha ficado grande demais para a linha de comando do Windows e não chegava a abrir. Agora ela roda de um arquivo e anota em vigia-janelas.txt quando liga (\"vigia pin ligada\"), para conferência.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.23_x64-setup.exe",
+  "versao": "0.7.23"
 }
