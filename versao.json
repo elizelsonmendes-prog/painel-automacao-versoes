@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.7_x64-setup.exe",
-  "versao": "0.7.7",
-  "notas": "Ajustar skill: o painel copia a pasta inteira da skill (modelos, PDFs, scripts) antes de o Claude preparar a proposta, e ao aplicar nenhum arquivo some. O campo \"O que mudar?\" já vem preenchido quando a skill importada cita caminhos de outro computador."
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.8_x64-setup.exe",
+  "notas": "Minutas em Word no Windows: o Claude agora pode rodar os scripts em Python das skills (como o gerar_minuta.py) também pelo PowerShell, sem pedir autorização. Antes a minuta saía em texto (.md).",
+  "versao": "0.7.8"
 }
