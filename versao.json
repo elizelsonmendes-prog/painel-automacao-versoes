@@ -1,5 +1,5 @@
 {
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.20_x64-setup.exe",
-  "versao": "0.7.20",
-  "notas": "PIN do token: o painel agora acha a janela \"Introduzir PIN\" (SafeSign) pelo título e digita o PIN guardado do perfil, com a janela na frente, uma vez por execução. Antes o vigia ficava parado lendo o Chrome, que trava enquanto espera o PIN, e não chegava a essa janela."
+  "notas": "Conversa como no chat do Claude: com o Claude trabalhando, o botão Enviar vira \"Parar\". Se você escrever uma mensagem, ele vira \"Parar e enviar\": o painel para o que o Claude está fazendo e manda a sua mensagem na mesma conversa. Esc também para.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.21_x64-setup.exe",
+  "versao": "0.7.21"
 }
