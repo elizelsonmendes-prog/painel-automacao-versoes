@@ -1,5 +1,5 @@
 {
-  "versao": "0.7.12",
-  "notas": "Certificado: o painel agora acha a janela \"Selecione um certificado\" do Chrome atual, que é desenhada dentro do próprio navegador, escolhe o certificado do perfil e aperta OK. Só aperta OK depois de confirmar que a linha certa ficou marcada; se não conseguir confirmar, avisa e deixa para a titular.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.12_x64-setup.exe"
+  "notas": "Para conferir: cada item agora mostra as partes e o assunto do processo, e diz qual é o ato (não só \"intimação expedida\"). Rotina: um sistema que não entra não faz mais a rotina pular os outros; cada fonte do perfil é tentada. Vale a partir da próxima rotina.",
+  "versao": "0.7.13",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.13_x64-setup.exe"
 }
