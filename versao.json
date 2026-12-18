@@ -1,5 +1,5 @@
 {
-  "notas": "Senhas de sites: cada site guardado ganhou \"Trocar usuário e senha\", além de \"Apagar\". Login campo a campo: o painel agora troca também o usuário que o Chrome preenche sozinho pelo usuário guardado no painel, para não entrar com a pessoa errada.",
-  "versao": "0.7.17",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.17_x64-setup.exe"
+  "notas": "PIN no PJe: o painel agora também digita o PIN guardado do perfil na janela \"Informe a senha\" do PJeOffice (usada pelo PJe, SEEU e PDPJ). Só digita com essa janela na frente, uma vez por execução. A janela do navegador e a do PJeOffice contam separado.",
+  "versao": "0.7.18",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.18_x64-setup.exe"
 }
