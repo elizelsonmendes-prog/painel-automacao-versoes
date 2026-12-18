@@ -1,5 +1,5 @@
 {
-  "versao": "0.7.11",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.11_x64-setup.exe",
-  "notas": "Login guardado: o painel procura a aba do site só no Chrome (o Edge fica em paz) e só nas abas do navegador, nunca em \"abas\" dentro da página. Na 0.7.9 e 0.7.10 ele podia ficar trocando notícias no Edge."
+  "versao": "0.7.12",
+  "notas": "Certificado: o painel agora acha a janela \"Selecione um certificado\" do Chrome atual, que é desenhada dentro do próprio navegador, escolhe o certificado do perfil e aperta OK. Só aperta OK depois de confirmar que a linha certa ficou marcada; se não conseguir confirmar, avisa e deixa para a titular.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.12_x64-setup.exe"
 }
