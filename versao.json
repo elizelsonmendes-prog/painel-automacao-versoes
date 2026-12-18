@@ -1,5 +1,5 @@
 {
-  "notas": "Perfis: ao trocar de perfil com a tela de Configurações (ou Cofre, Conversa) aberta, a tela agora mostra os dados do perfil novo. Antes continuava mostrando a pasta e os sistemas do perfil anterior, e salvar ali misturava os perfis.",
-  "versao": "0.7.10",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.10_x64-setup.exe"
+  "versao": "0.7.11",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.11_x64-setup.exe",
+  "notas": "Login guardado: o painel procura a aba do site só no Chrome (o Edge fica em paz) e só nas abas do navegador, nunca em \"abas\" dentro da página. Na 0.7.9 e 0.7.10 ele podia ficar trocando notícias no Edge."
 }
