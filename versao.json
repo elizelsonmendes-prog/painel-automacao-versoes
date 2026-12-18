@@ -1,5 +1,5 @@
 {
-  "versao": "0.7.15",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.15_x64-setup.exe",
-  "notas": "Login guardado de outra pessoa: quando o escritório cadastra no painel um login de site que é de outra pessoa (ex.: a assessora entra com o login do procurador, que autorizou), o Claude agora trabalha com ele em vez de parar dizendo que o usuário é diferente."
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.16_x64-setup.exe",
+  "versao": "0.7.16",
+  "notas": "Login guardado (SEI e outros): o painel agora reconhece o campo de senha também pelo nome do campo, porque o Chrome nem sempre avisa que ele é de senha. Antes o painel achava que o cursor estava num campo comum e não digitava a senha."
 }
