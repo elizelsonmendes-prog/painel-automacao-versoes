@@ -1,5 +1,5 @@
 {
-  "notas": "Para conferir: cada item agora mostra as partes e o assunto do processo, e diz qual é o ato (não só \"intimação expedida\"). Rotina: um sistema que não entra não faz mais a rotina pular os outros; cada fonte do perfil é tentada. Vale a partir da próxima rotina.",
-  "versao": "0.7.13",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.13_x64-setup.exe"
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.14_x64-setup.exe",
+  "versao": "0.7.14",
+  "notas": "Login guardado (SEI e outros): o painel agora \"acorda\" a página no Chrome antes de procurar os campos e tenta por mais tempo. Se mesmo assim não enxergar os campos, faz campo a campo: o Claude clica no campo de usuário e o painel digita o usuário; o Claude clica no campo de senha e o painel digita a senha e aperta Enter. O painel só digita com o site certo na frente e o cursor dentro da página."
 }
