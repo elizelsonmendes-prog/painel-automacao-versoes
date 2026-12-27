@@ -1,5 +1,5 @@
 {
-  "notas": "Prazos do TJPR e minutas na rotina.\n1) O painel agora conhece os feriados e os dias sem expediente do TJPR em 2026 e 2027. Em 2026, o Dia da Justiça foi transferido para 18/12.\n2) Prazo do TJPR que aparece com data de 18/12/2026 pode, na verdade, vencer em 21/01/2027. As datas já lançadas não mudam sozinhas: confira cada uma no processo.\n3) A rotina passa a preparar a minuta de todo prazo que pede peça e é do seu escritório. O que faltar fica marcado para você preencher.\n4) O relatório diz por que uma peça ficou sem minuta. Peça de parceria segue o que está no perfil.\n5) Preparar mais minutas gasta mais do seu plano do Claude. Toda minuta é rascunho: revise antes de usar.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.31_x64-setup.exe",
-  "versao": "0.7.31"
+  "notas": "Entrada nos sistemas e conferência de prazos.\n1) PIN: se o primeiro PIN foi aceito e outro programa pedir de novo (como no e-SAJ), o painel digita uma segunda e última vez. Para isso, guarde o PIN de novo em Configurações › Perfis e leia o aviso, que mudou. Sem isso, continua uma vez só.\n2) eproc que recusa o certificado (visto na JFPR e no TRF4): a rotina tenta o acesso alternativo uma vez e segue, sem esperar 5 minutos. Se o sistema ficar de fora, confira à mão.\n3) Prazo antigo com data diferente da do tribunal: a rotina refaz a conta com os feriados atuais antes de avisar. A data já lançada não muda sozinha.\n4) Botão de Ações rápidas removido não volta mais ao salvar as Configurações.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.32_x64-setup.exe",
+  "versao": "0.7.32"
 }
