@@ -1,5 +1,5 @@
 {
-  "notas": "Resumo do caso: olhar o movimento e já saber do que se trata.\n1) Cada prazo, minuta, audiência e item para conferir mostra as partes e o assunto, com o cliente destacado.\n2) Clique no item ou em \"Resumo\": quem é quem, do que trata, o que aconteceu, o que fazer e até quando, pontos de atenção e o trecho da intimação.\n3) O relatório da rotina lista cada intimação lida, inclusive as que não têm prazo (ex.: alvará).\n4) O que o Claude não leu aparece como \"não informado\". Em prazos antigos, use \"Completar com o Claude\".\n5) O resumo vale para as intimações lidas a partir desta versão. Ele é um apoio: confira no processo antes de agir.",
-  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.30_x64-setup.exe",
-  "versao": "0.7.30"
+  "notas": "Prazos do TJPR e minutas na rotina.\n1) O painel agora conhece os feriados e os dias sem expediente do TJPR em 2026 e 2027. Em 2026, o Dia da Justiça foi transferido para 18/12.\n2) Prazo do TJPR que aparece com data de 18/12/2026 pode, na verdade, vencer em 21/01/2027. As datas já lançadas não mudam sozinhas: confira cada uma no processo.\n3) A rotina passa a preparar a minuta de todo prazo que pede peça e é do seu escritório. O que faltar fica marcado para você preencher.\n4) O relatório diz por que uma peça ficou sem minuta. Peça de parceria segue o que está no perfil.\n5) Preparar mais minutas gasta mais do seu plano do Claude. Toda minuta é rascunho: revise antes de usar.",
+  "url": "https://raw.githubusercontent.com/elizelsonmendes-prog/painel-automacao-versoes/main/instaladores/Painel-da-automacao_0.7.31_x64-setup.exe",
+  "versao": "0.7.31"
 }
